@@ -1,9 +1,9 @@
 /**
- * Google Ads API v19 — Lead Factory
+ * Google Ads API v26 — Lead Factory
  * Endpoints: /customers:listAccessibleCustomers, /googleAds:search
  */
 
-const GOOGLE_ADS_BASE = "https://googleads.googleapis.com/v19";
+const GOOGLE_ADS_BASE = "https://googleads.googleapis.com/v26";
 
 function getDeveloperToken(): string {
   return process.env.GOOGLE_ADS_DEVELOPER_TOKEN ?? "";
@@ -100,7 +100,6 @@ export type GoogleAdsDateRange =
   | "LAST_7_DAYS"
   | "LAST_14_DAYS"
   | "LAST_30_DAYS"
-  | "LAST_90_DAYS"
   | "THIS_MONTH"
   | "LAST_MONTH"
   | "TODAY"
